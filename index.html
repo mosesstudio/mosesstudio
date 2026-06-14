@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A modern, responsive portfolio website." />
+  <title>Portfolio | Home</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{color-scheme:dark;}
+    .glass{background:rgba(17,24,39,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
+    .ring-soft{box-shadow:0 0 0 1px rgba(148,163,184,.18) inset;}
+    .shadow-soft{box-shadow:0 20px 60px rgba(0,0,0,.45);}
+    .gradient-text{background:linear-gradient(90deg,#a78bfa,#22d3ee,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;}
+    .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+    .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;z-index:50;padding:.75rem 1rem;border-radius:.75rem;background:#111827;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Background -->
+  <div aria-hidden="true" class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(167,139,250,.20),transparent_60%),radial-gradient(900px_500px_at_80%_20%,rgba(34,211,238,.18),transparent_55%),radial-gradient(800px_600px_at_50%_90%,rgba(52,211,153,.14),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(2,6,23,.65),rgba(2,6,23,.95))]"></div>
+  </div>
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/60 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3 font-semibold tracking-tight">
+          <span class="grid size-9 place-items-center rounded-2xl bg-white/5 ring-1 ring-white/10">
+            <span class="text-lg"><img src="logo.jpeg" alt="" class="rounded-2xl"></span>
+          </span>
+          <span>MOSES STUDIO</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+          <a class="px-3 py-2 rounded-lg text-sm font-medium bg-white/5 ring-1 ring-white/10" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="contact.html" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-white text-slate-900 px-4 py-2 text-sm font-semibold hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-cyan-300">Hire Me</a>
+          <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10 px-3 py-2 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-cyan-300" aria-expanded="false" aria-controls="mobileMenu">
+            <span class="sr-only">Open menu</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="lg:hidden hidden pb-4" role="dialog" aria-modal="false">
+        <div class="grid gap-1 rounded-2xl bg-white/5 ring-1 ring-white/10 p-2">
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+          <a class="mt-1 px-3 py-2 rounded-xl text-sm font-semibold bg-white text-slate-900" href="contact.html">Hire me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <!-- Hero -->
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 lg:pt-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <p class="inline-flex items-center gap-2 rounded-full bg-white/5 ring-1 ring-white/10 px-4 py-2 text-xs font-semibold text-slate-200">
+            <span class="size-2 rounded-full bg-emerald-400"></span>
+            Available for freelance & contract work
+          </p>
+          <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight">
+           We design & deliver <span class="gradient-text">captivating</span> 3D product animations built to elevate brands.
+          </h1>
+          <p class="mt-5 text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+           Moses Studio is a high-end production house that transforms everyday products into cinematic experiences. We specialize in photorealistic 3D animations that bridge creativity and precision – bringing imagination to life, frame by frame.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="portfolio.html" class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-900 px-5 py-3 text-sm font-semibold hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-cyan-300">View Portfolio</a>
+            <a href="service.html" class="inline-flex items-center justify-center rounded-2xl bg-white/5 ring-1 ring-white/10 px-5 py-3 text-sm font-semibold hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-cyan-300">See Services</a>
+          </div>
+          <dl class="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-4 max-w-xl">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <dt class="text-xs text-slate-300">Projects shipped</dt>
+              <dd class="mt-2 text-2xl font-semibold">25+</dd>
+            </div>
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <dt class="text-xs text-slate-300">Avg. delivery</dt>
+              <dd class="mt-2 text-2xl font-semibold">2–4 wks</dd>
+            </div>
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4 col-span-2 sm:col-span-1">
+              <dt class="text-xs text-slate-300">Client satisfaction</dt>
+              <dd class="mt-2 text-2xl font-semibold">5.0 ★</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-white/5 ring-1 ring-white/10 p-6 shadow-soft overflow-hidden">
+            <div class="absolute -top-24 -right-24 size-64 rounded-full bg-purple-500/20 blur-3xl" aria-hidden="true"></div>
+            <div class="absolute -bottom-24 -left-24 size-64 rounded-full bg-cyan-500/20 blur-3xl" aria-hidden="true"></div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-sm text-slate-300">Featured Case Study</p>
+                <h2 class="mt-1 text-xl font-semibold">Brand + Animation Launch</h2>
+              </div>
+              <span class="rounded-xl bg-emerald-400/15 text-emerald-200 ring-1 ring-emerald-400/25 px-3 py-1 text-xs font-semibold">2024</span>
+            </div>
+            <div class="mt-6 grid gap-3">
+              <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                <p class="text-xs text-slate-300">Goal</p>
+                <p class="mt-1 text-sm">Create a high-impact animated product launch video and brand refresh to boost engagement and conversions.</p>
+              </div>
+              <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                <p class="text-xs text-slate-300">Deliverables</p>
+                <ul class="mt-1 text-sm text-slate-200 list-disc pl-5 space-y-1">
+                  <li>3D Product Animation</li>
+                  <li>Motion Design System</li>
+                  <li>Performance optimization</li>
+                </ul>
+              </div>
+              <a href="portfolio.html" class="mt-1 inline-flex items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/10 px-4 py-3 text-sm font-semibold hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-cyan-300">Explore more work</a>
+            </div>
+          </div>
+          <div class="mt-6 grid grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <p class="text-xs text-slate-300">Stack</p>
+              <p class="mt-2 text-sm font-semibold">Blender • Cinema 4D • Autodesk Maya </p>
+            </div>
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <p class="text-xs text-slate-300">Focus</p>
+              <p class="mt-2 text-sm font-semibold">UVisual Storytelling • Motion Design • Conversion Strategy
+
+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- What I do -->
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">What we can help you build</h2>
+          <p class="mt-2 text-slate-300 max-w-2xl">High-impact visuals and digital content designed for clarity, emotion, and performance.</p>
+        </div>
+        <a href="service.html" class="text-sm font-semibold text-cyan-200 hover:text-cyan-100">See full services →</a>
+      </div>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold text-lg">3D Product Animations</h3>
+          <p class="mt-2 text-sm text-slate-300">Cinematic visuals, realistic materials, camera motion & lighting crafted to bring your product to life.</p>
+        </article>
+        <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold text-lg">Marketing & Promo Videos</h3>
+          <p class="mt-2 text-sm text-slate-300">Short-form videos optimized for ads, social media, and conversion.</p>
+        </article>
+        <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-semibold text-lg">Product Launch Packages</h3>
+          <p class="mt-2 text-sm text-slate-300">Custom animations integrated with web or landing pages designed to impress and convert.</p>
+        </article>
+      </div>
+    </section>
+    <!-- CTA -->
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-8 sm:p-10 shadow-soft">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Ready to build something great?</h2>
+            <p class="mt-2 text-slate-300">Send a message — we’ll reply with next steps, timeline, and a clear quote.</p>
+          </div>
+          <div class="flex gap-3 flex-wrap">
+            <a href="contact.html" class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-900 px-5 py-3 text-sm font-semibold hover:bg-slate-100">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
+        <div>
+          <p class="font-semibold">Moses Studio</p>
+          <p class="mt-1 text-sm text-slate-400">© <span id=""></span>2024 Moses Studio — All rights reserved.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-sm">
+          <a class="text-slate-300 hover:text-white" href="about.html">About</a>
+          <a class="text-slate-300 hover:text-white" href="service.html">Services</a>
+          <a class="text-slate-300 hover:text-white" href="portfolio.html">Portfolio</a>
+          <a class="text-slate-300 hover:text-white" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Team — collaborators and roles." />
+  <title>Portfolio | Team</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{color-scheme:dark;}
+    .gradient-text{background:linear-gradient(90deg,#a78bfa,#22d3ee,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;}
+    .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+    .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;z-index:50;padding:.75rem 1rem;border-radius:.75rem;background:#111827;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div aria-hidden="true" class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(167,139,250,.20),transparent_60%),radial-gradient(900px_500px_at_80%_20%,rgba(34,211,238,.18),transparent_55%),radial-gradient(800px_600px_at_50%_90%,rgba(52,211,153,.14),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(2,6,23,.65),rgba(2,6,23,.95))]"></div>
+  </div>
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/60 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3 font-semibold tracking-tight">
+          <span class="grid size-9 place-items-center rounded-2xl bg-white/5 ring-1 ring-white/10"><span class="text-lg"><img src="logo.jpeg" alt="" class="rounded-2xl"></span></span>
+          <span>MOSES STUDIO</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium bg-white/5 ring-1 ring-white/10" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </nav>
+        <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10 px-3 py-2 text-sm font-semibold" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="sr-only">Open menu</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="lg:hidden hidden pb-4">
+        <div class="grid gap-1 rounded-2xl bg-white/5 ring-1 ring-white/10 p-2">
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="max-w-3xl">
+      <p class="text-sm font-semibold text-cyan-200">Team</p>
+      <h1 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">Small team, <span class="gradient-text">big</span> Visuals.</h1>
+      <p class="mt-4 text-slate-300 leading-relaxed">We’re a tight-knit team of creatives with a shared obsession for detail, motion, and meaningful storytelling.
+        From concept to final render, we handle every part of the 3D production process with precision and purpose.
+      </p>
+    </header>
+    <section class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4" aria-label="Team members">
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-4">
+          <img src="team 1.jpg" width="50" alt="" class="rounded-2xl"><div class="">
+          </div>
+          <div>
+            <h2 class="font-semibold">Mr. Moses</h2>
+            <p class="text-sm text-slate-300">3D Artist & Motion Designer</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-300">Leads creative direction, animation, and overall visual execution.</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D Animation</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Lightning</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Motion Design</span>
+        </div>
+      </article>
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-4">
+          <img src="team 2.jpg" width="50" alt="" class="rounded-2xl"> <div class="">
+          </div>
+          <div>
+            <h2 class="font-semibold">Mr. Abubakri</h2>
+            <p class="text-sm text-slate-300">Art Director & Visual Designer</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-300">Crafts storyboards, styleframes, and brand-integrated aesthetics for each project.</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Storyboarding</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Visual Direction</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Design Systems</span>
+        </div>
+      </article>
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-4">
+          <img src="team 3.jpg" width="50" alt="" class="rounded-2xl"><div class="">
+          </div>
+          <div>
+            <h2 class="font-semibold">Mr. Ezekiel</h2>
+            <p class="text-sm text-slate-300">Rendering & Post-Production</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-300">Handles final compositing, rendering passes, video edits, and delivery optimization.</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Rendering</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Compositing</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Color Grading</span>
+        </div>
+      </article>
+            <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <div class="flex items-center gap-4">
+          <img src="team 4.jpg" width="50" alt="" class="rounded-2xl"><div class="">
+          </div>
+          <div>
+            <h2 class="font-semibold">Mr. Alex</h2>
+            <p class="text-sm text-slate-300">Client Strategy & Script</p>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-slate-300">Supports messaging, content flow, and aligning animation with your brand’s voice.</p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs">
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Scripting</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Content Planning</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Brand Strategy</span>
+        </div>
+      </article>
+    </section>
+    <section class="mt-12 rounded-3xl bg-white/5 ring-1 ring-white/10 p-8">
+      <h2 class="text-2xl font-semibold">We focus on impact, not headcount.</h2>
+      <p class="mt-2 text-slate-300">Every project is handled by experts who care deeply about quality, timelines, and the final result. You’re not hiring a crowd — you’re partnering with a focused team that delivers.</p>
+      <a href="contact.html" class="mt-6 inline-flex items-center justify-center rounded-2xl bg-white text-slate-900 px-5 py-3 text-sm font-semibold hover:bg-slate-100">Contact Us</a>
+    </section>
+  </main>
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <p class="text-sm text-slate-400">© <span id=""></span>2024 Moses Studio. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

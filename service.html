@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Services — what I offer and how I work." />
+  <title>Portfolio | Services</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{color-scheme:dark;}
+    .gradient-text{background:linear-gradient(90deg,#a78bfa,#22d3ee,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;}
+    .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+    .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;z-index:50;padding:.75rem 1rem;border-radius:.75rem;background:#111827;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div aria-hidden="true" class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(167,139,250,.20),transparent_60%),radial-gradient(900px_500px_at_80%_20%,rgba(34,211,238,.18),transparent_55%),radial-gradient(800px_600px_at_50%_90%,rgba(52,211,153,.14),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(2,6,23,.65),rgba(2,6,23,.95))]"></div>
+  </div>
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/60 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3 font-semibold tracking-tight">
+          <span class="grid size-9 place-items-center rounded-2xl bg-white/5 ring-1 ring-white/10"><span class="text-lg"><img src="logo.jpeg" alt="" class="rounded-2xl"></span></span>
+          <span>MOSES STUDIO</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium bg-white/5 ring-1 ring-white/10" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </nav>
+        <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10 px-3 py-2 text-sm font-semibold" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="sr-only">Open menu</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="lg:hidden hidden pb-4">
+        <div class="grid gap-1 rounded-2xl bg-white/5 ring-1 ring-white/10 p-2">
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="max-w-3xl">
+      <p class="text-sm font-semibold text-cyan-200">Our Services</p>
+      <h1 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">Everything you need to launch <span class="gradient-text">stunning</span> 3D product visuals.</h1>
+      <p class="mt-4 text-slate-300 leading-relaxed">Choose a full-service package or mix-and-match deliverables. Clear scope, sharp visuals, and performance-ready output for any platform.</p>
+    </header>
+    <section class="mt-10 grid lg:grid-cols-3 gap-4">
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <h2 class="text-lg font-semibold">3D Product Animation</h2>
+        <p class="mt-2 text-sm text-slate-300">Concept, modeling, lighting, camera work, and editing — all in one flow.</p>
+        <ul class="mt-4 text-sm text-slate-300 space-y-2 list-disc pl-5">
+          <li>Cinematic product reveals</li>
+          <li>Visual feacture highlights</li>
+          <li>Social-ready promo edits</li>
+          <li>E-commerce and ad animations</li>
+        </ul>
+      </article>
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <h2 class="text-lg font-semibold">Product Visualization</h2>
+        <p class="mt-2 text-sm text-slate-300">Photoreal still renders for web, packaging, decks, and brand campaigns.</p>
+        <ul class="mt-4 text-sm text-slate-300 space-y-2 list-disc pl-5">
+          <li>High-quality images</li>
+          <li>Multiple angles and use-cases</li>
+          <li>Studio and in-situation mockups</li>
+        </ul>
+      </article>
+      <article class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <h2 class="text-lg font-semibold">Launch & Promo Videos</h2>
+        <p class="mt-2 text-sm text-slate-300">Short-form content to introduce new products or boost engagement.</p>
+        <ul class="mt-4 text-sm text-slate-300 space-y-2 list-disc pl-5">
+          <li>Scroll-stopping video ads</li>
+          <li>App & product launch trailers</li>
+          <li>Motion graphics overlays</li>
+        </ul>
+      </article>
+    </section>
+    <section class="mt-10 grid lg:grid-cols-12 gap-4">
+      <div class="lg:col-span-7 rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <h2 class="font-semibold text-xl">Process</h2>
+        <ol class="mt-4 space-y-3">
+          <li class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+            <p class="text-sm font-semibold">1) Discovery</p>
+            <p class="mt-1 text-sm text-slate-300">Understand your product, audience, and visual goals.</p>
+          </li>
+          <li class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+            <p class="text-sm font-semibold">2) Design</p>
+            <p class="mt-1 text-sm text-slate-300">Moodboards, storyboards, and style direction.</p>
+          </li>
+          <li class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+            <p class="text-sm font-semibold">3) Production</p>
+            <p class="mt-1 text-sm text-slate-300">Model, light, animate, render, and refine.</p>
+          </li>
+          <li class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+            <p class="text-sm font-semibold">4) Delivery</p>
+            <p class="mt-1 text-sm text-slate-300">Final files supplied, web-ready exports, and usage guide.</p>
+          </li>
+        </ol>
+      </div>
+      <aside class="lg:col-span-5 rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+        <h2 class="font-semibold text-xl">Typical deliverables</h2>
+        <div class="mt-4 flex flex-wrap gap-2 text-sm">
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Cinematic animation cut (10–60s)</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Rendered stills (multiple formats)</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Web export (MP4, WebM, GIF)</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Optimized cover/poster frames</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Styleframes + editable assets</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Performance + compression pass</span>
+          <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-3 py-1">Optional source/project files</span>
+        </div>
+        <div class="mt-6 rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+          <p class="text-sm text-slate-300">Want a quote?</p>
+          <a href="contact.html" class="mt-3 inline-flex w-full items-center justify-center rounded-2xl bg-white text-slate-900 px-5 py-3 text-sm font-semibold hover:bg-slate-100">Contact me</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <p class="text-sm text-slate-400">© <span id=""></span>2024 Moses Studio. Designed for impact.</p>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

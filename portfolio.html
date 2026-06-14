@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio — selected projects and case studies." />
+  <title>Portfolio | Work</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{color-scheme:dark;}
+    .gradient-text{background:linear-gradient(90deg,#a78bfa,#22d3ee,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;}
+    .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+    .skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;z-index:50;padding:.75rem 1rem;border-radius:.75rem;background:#111827;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div aria-hidden="true" class="fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(167,139,250,.20),transparent_60%),radial-gradient(900px_500px_at_80%_20%,rgba(34,211,238,.18),transparent_55%),radial-gradient(800px_600px_at_50%_90%,rgba(52,211,153,.14),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(2,6,23,.65),rgba(2,6,23,.95))]"></div>
+  </div>
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/60 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3 font-semibold tracking-tight">
+          <span class="grid size-9 place-items-center rounded-2xl bg-white/5 ring-1 ring-white/10"><span class="text-lg"><img src="logo.jpeg" alt="" class="rounded-2xl"></span></span>
+          <span>MOSES STUDIO</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium bg-white/5 ring-1 ring-white/10" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-lg text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </nav>
+        <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10 px-3 py-2 text-sm font-semibold" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="sr-only">Open menu</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2zm0 6h14a1 1 0 110 2H3a1 1 0 010-2z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="lg:hidden hidden pb-4">
+        <div class="grid gap-1 rounded-2xl bg-white/5 ring-1 ring-white/10 p-2">
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="index.html">Home</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="about.html">About</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="service.html">Services</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="portfolio.html">Portfolio</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="team.html">Team</a>
+          <a class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-white/5" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <header class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+      <div class="max-w-3xl">
+        <p class="text-sm font-semibold text-cyan-200">Portfolio</p>
+        <h1 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight">Selected work & <span class="gradient-text">case studies</span></h1>
+      </div>
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Project categories">
+        <button class="filterBtn rounded-xl px-4 py-2 text-sm font-semibold bg-white text-slate-900" data-filter="all" role="tab" aria-selected="true">Our Past Projects</button>
+      </div>
+    </header>
+    <section class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4" aria-label="Projects">
+      <!-- Card template -->
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="web">
+          <div class="text-center">
+            <a href="Moses Studio Project.mp4"><video src="Moses Studio Project.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D Product Animation</h2>
+            <span class="text-xs text-slate-300">Animation</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">Slick, minimal product animation for a premium fragrance line.</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Blender</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Product</span>
+          </div>
+        </div>
+      </article>
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="ui">
+          <div class="text-center">
+            <a href="Michael Kors Handbag Project.mp4"><video src="Michael Kors Handbag Project.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D Handbag Animation</h2>
+            <span class="text-xs text-slate-300">Bag</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">3D handbag animation made for Michael kors </p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div>
+        </div>
+      </article>
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="brand">
+          <div class="text-center">
+            <a href="Cosmetic Animation made ny Moses Team.mp4"><video src="Cosmetic Animation made ny Moses Team.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">Animated Social Ads</h2>
+            <span class="text-xs text-slate-300">Promo</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">Short-form video ads optimized for Instagram and TikTok.</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Product Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div>
+           </div>
+      </article>
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="brand">
+          <div class="text-center">
+            <a href="jewelry animation.mp4"><video src="jewelry animation.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D Jewelry Animation</h2>
+            <span class="text-xs text-slate-300">Animation</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">High-quality short form jewelry animation ads tailored for Instagram Reels and TikTok.</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Jewelry Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div> </div>
+      </article>
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="brand">
+          <div class="text-center">
+            <a href="Jewelry design.mp4"><video src="Jewelry design.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D Jewelry Animation</h2>
+            <span class="text-xs text-slate-300">Animation</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">Premium 3D Jewelry animation video for Instagram Reels and TikTok.</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D Jewelry Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div>
+        </div>
+      </article>
+      <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="3D Animation">
+          <div class="text-center">
+            <a href="Dramatic KeyShot Product Animation.mp4"><video src="Dramatic KeyShot Product Animation.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">Product Launch Animation</h2>
+            <span class="text-xs text-slate-300">3D Animation</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">Cinematic 3D sequence showcasing design, function, and features of a new device.</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Motion Design</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Audio Sync</span>
+          </div>
+        </div>
+      </article>
+                   <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="ui">
+          <div class="text-center">
+            <a href="Firm.mp4"><video src="Firm.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D CGI Product Animation</h2>
+            <span class="text-xs text-slate-300">Cosmetic</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">3D CGI Product Animation for Maison Francis Kurkdjian Paris</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div>
+        </div>
+      </article>
+                   <article class="project rounded-3xl bg-white/5 ring-1 ring-white/10 overflow-hidden" data-tags="ui">
+          <div class="text-center">
+            <a href="Hair & Body Perfume Mist.mp4"><video src="Hair & Body Perfume Mist.mp4"></video></a>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">3D Cosmetic Animation</h2>
+            <span class="text-xs text-slate-300">Cosmetic</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">3D Cosmetic Animation Design for Quick Flick</p>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">Animation</span>
+            <span class="rounded-full bg-white/5 ring-1 ring-white/10 px-2 py-1">3D</span>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="mt-12 rounded-3xl bg-white/5 ring-1 ring-white/10 p-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-semibold">Want something like this?</h2>
+          <p class="mt-2 text-slate-300">Tell us about your project and we’ll recommend the best visual approach.</p>
+        </div>
+        <a href="contact.html" class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-900 px-5 py-3 text-sm font-semibold hover:bg-slate-100">Start a project</a>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <p class="text-sm text-slate-400">© <span id=""></span>2024 Moses Studio. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+    // Filtering
+    const btns = Array.from(document.querySelectorAll('.filterBtn'));
+    const projects = Array.from(document.querySelectorAll('.project'));
+    const setActiveBtn = (active) => {
+      btns.forEach(b => {
+        const isActive = b === active;
+        b.setAttribute('aria-selected', String(isActive));
+        b.className = isActive
+          ? 'filterBtn rounded-xl px-4 py-2 text-sm font-semibold bg-white text-slate-900'
+          : 'filterBtn rounded-xl px-4 py-2 text-sm font-semibold bg-white/5 ring-1 ring-white/10 hover:bg-white/10';
+      });
+    };
+    const applyFilter = (tag) => {
+      projects.forEach(card => {
+        const tags = (card.getAttribute('data-tags') || '').split(/\s+/).filter(Boolean);
+        const show = tag === 'all' ? true : tags.includes(tag);
+        card.classList.toggle('hidden', !show);
+      });
+    };
+    btns.forEach(b => b.addEventListener('click', () => {
+      const filter = b.getAttribute('data-filter');
+      setActiveBtn(b);
+      applyFilter(filter);
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
