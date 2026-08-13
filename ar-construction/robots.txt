@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arconstructionbirmingham.co.uk/sitemap.xml
